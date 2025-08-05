@@ -14,7 +14,7 @@ Book API usando GraphQL
 ### Ejemplo consulta libros
 
 Query
-```JSON
+```
 {
   books {
      id
@@ -66,7 +66,7 @@ Response
 ### Ejemplo consulta categorias (con paginador)
 
 Query
-```JSON
+```
 {
   categories(limit: 2, page: 1) {
     data {
