@@ -26,10 +26,6 @@ class CategoryType extends GraphQLType
                 'type' => Type::nonNull(Type::string()),
                 'description' => 'Name of the category',
             ],
-            'books' => [
-                'type' => Type::listOf(GraphQL::type('Book')),
-                'description' => 'List of books'
-            ]
         ];
     }
 }

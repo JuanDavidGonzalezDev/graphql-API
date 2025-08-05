@@ -26,10 +26,6 @@ class BookType extends GraphQLType
                 'type' => Type::nonNull(Type::string()),
                 'description' => 'Title of the book',
             ],
-            // 'description' => [
-            //     'type' => Type::nonNull(Type::string()),
-            //     'description' => 'Description of the book',
-            // ], 
             'category' => [
                 'type' => GraphQL::type('Category'),
                 'description' => 'Category of the book',

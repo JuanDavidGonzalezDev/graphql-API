@@ -97,6 +97,18 @@ return [
             // An array of middlewares, overrides the global ones
             'execution_middleware' => null,
         ],
+        'category' => [
+            'query' => [
+                'categories' => App\GraphQL\Queries\Category\CategoriesQuery::class,
+            ],
+            'mutation' => [],
+            'types' => [
+                'Category' => App\GraphQL\Types\CategoryType::class,
+            ],
+            'middleware' => null,
+            'method' => ['GET', 'POST'],
+            'execution_middleware' => null,
+        ],
     ],
 
     // The global types available to all schemas.
